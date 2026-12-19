@@ -5,7 +5,8 @@ var favgames: [String: Int] = (
     "GTA V Enhanced",
     "Minecraft",
     "Horizon Zero Dawn",
-    "Steam VR Essentials Pack"
+    "Steam VR Essentials Pack",
+    "Sims"
 )
 
 print("🎮 Моя ігрова полиця")
